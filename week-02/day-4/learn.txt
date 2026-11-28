@@ -1,0 +1,9 @@
+Debugging Strategy:
+ - Snapshot: Do a git commit
+ - Paste the trace: Let it figure out
+ - Guide with debug.md:
+	- Reproduce consistently
+	- Investigate, hypothesis
+	- Demonstrate root cause
+	- Fix and Prove
+	- Lessons learned in CLAUDE.md
