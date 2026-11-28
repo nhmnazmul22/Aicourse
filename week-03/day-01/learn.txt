@@ -1,0 +1,15 @@
+Pro techniques fall into 2 camps:
+   - CHAOS
+      - YOLO
+      - Ralph Loops
+      - GSD
+      - Swarms
+   - Control
+      - Use of files
+      - Self-correcting
+      - Sandboxes
+      - Orchestration
+   - The goal is controlled CHAOS
+      - Driven by project maturity and your comfort
+      - Start by prioritizing Control
+
