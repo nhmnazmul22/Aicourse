@@ -1,0 +1,9 @@
+Sandboxing:
+   - More secure
+   - More productive
+   - Avoid approval fatigue
+
+3 main approaches:
+   - Native sandbox - runs on your machine
+   - Managed Cloud sandbox - Runs on Anthropic cloud
+   - Third party Cloud sandbox - Runs on third party cloud
