@@ -13,3 +13,11 @@ Pro techniques fall into 2 camps:
       - Driven by project maturity and your comfort
       - Start by prioritizing Control
 
+AI techniques:
+   - MCP
+   - Skills
+   - Plugins
+   - Commands
+   - Sub-agents
+   - Multi-agents
+   - Hooks
