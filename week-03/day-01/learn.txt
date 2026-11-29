@@ -13,7 +13,7 @@ Pro techniques fall into 2 camps:
       - Driven by project maturity and your comfort
       - Start by prioritizing Control
 
-AI techniques:
+AI Pro /techniques:
    - MCP
    - Skills
    - Plugins
@@ -21,3 +21,17 @@ AI techniques:
    - Sub-agents
    - Multi-agents
    - Hooks
+
+Pros & cons of sub-agents:
+   Pros:
+      - Parallelism - accelerate by working on different components at the same time.
+      - Self-correction - keep the project on rails by having agents that check and test.
+      - context efficiency - Keep context unpolluted with information related to other tasks.
+      - Task focus - Keep bounded responsibility and prompts to each Agents, reducing context switching.
+
+   Cons:
+      - Orchestration complexity - more moving parts
+      - Boundary issues - mistakes in the dependencies between agents.
+      - Error amplification - mistakes can compound leading to unreliable outcomes or chaos.
+      - Costs - tokens can add up.
+
