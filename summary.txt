@@ -1,0 +1,18 @@
+Week 01:
+   - Agentic coding Landscape
+   - Foundations AGENTS.md context
+   - Cursor, Copilot, Codex and Antigravity
+   - Project 1 in YOLO mode (Kanban)
+   - Project 2: Commercial MVP (Personal Portfolio)
+Week 02:
+   - Claude code, OpenCode others CLI tools
+   - Commands, Checkpoints, Ralph Loops
+   - MCP, skills, Plugin
+   - Workflows, Team, Debugging
+   - Project 3: SaaS Platform (pre-legal)
+Week 03:
+   - Multi-agents, Sub-agents and Hooks
+   - Sandboxing
+   - Large codebase Workflows
+   - Swarms Orchestrators
+   - Project 4: Capstone (Finally)
