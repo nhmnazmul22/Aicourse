@@ -1,0 +1,9 @@
+Claude Agent Teams:
+   What they are:
+      - Coordinate multiple Claude code/codex instance.
+      - One acts as the team lead, assigning task.
+      - Team-mates work and interact independently.
+   When to use them:
+      - Parallel research; debug with difference hypotheses
+      - Own independent modules
+      - Own different layers (frontend, backend, etc).
