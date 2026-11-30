@@ -1,0 +1,11 @@
+The Major takeaways:
+   - Pick the coding agent & workflow based on :
+      1. Project Maturity & Risk appetite
+      2. Your skills
+      3. Your Preference
+   - Follow these steps:
+      1. Pick the plugins that work for you
+      2. Add specific skills (and MCP)
+      3. Trial & error; discard often
+      4. Use git
+      5. User markdown docs.
