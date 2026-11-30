@@ -1,0 +1,6 @@
+Large codebase & large team:
+   - Detailed AGENTS.md and others doc.
+   - Consistent workflows / Plugins.
+   - Special skills for project techniques.
+   - Good tests that don't over-mock.
+   - Human reviewer; reject slop.
